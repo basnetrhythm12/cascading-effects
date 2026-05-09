@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grad1{
+            height: 100px;
+            width: 500px;
+            background: linear-gradient(rgb(255, 0, 208), rgb(228, 232, 13));
+        }
+        
+        h1{
+            animation-name: spin;
+            animation-duration: 4s;
+        }
+        @keyframes spin{
+            0%{
+
+            }
+            100%{
+                transform: rotate(360deg);
+                border-radius: 50%;
+            }
+        }
+        div{
+            animation-name: move;
+            animation-duration: 4s;
+            
+        }
+        @keyframes move{
+            0%
+            {
+                transform: translateX(0px);
+            }
+            100%
+            {
+                transform: translateX(500px);
+            }
+
+        }
+        .yes{
+            animation-name: color;
+            animation-duration: 10s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes color{
+            0%
+            {
+                color: rgb(206, 197, 12);
+            }
+            50%
+            {
+                color: rgb(255, 0, 0);
+            }
+            100%
+            {
+                color: rgb(8, 37, 201);
+            }
+        }
+        
+       
+
+
+
+    </style>
+</head>
+<body>
+    <h2 class="yes">CSS</h2>
+    <h1>Linear Gradient</h1>
+    <div id="grad1">
+    </div><br>
+    <h1>Animations!!</h1>
+    <Div class="yes">
+        HELLO WORLD
+    </Div>
+    
+    
+</body>
+</html>
